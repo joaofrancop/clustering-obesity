@@ -1,0 +1,15 @@
+*.pkl
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
